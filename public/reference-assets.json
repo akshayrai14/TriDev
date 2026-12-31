@@ -1,0 +1,205 @@
+{
+  "source": "https://polyhaven.com",
+  "licence": "CC0 1.0 Universal (public domain)",
+  "skies": [
+    {
+      "mood": "dawn",
+      "file": "hdri/dawn.hdr",
+      "slug": "qwantani_sunrise_puresky",
+      "name": "Qwantani Sunrise (Pure Sky)",
+      "authors": [
+        "Greg Zaal",
+        "Jarod Guest"
+      ],
+      "page": "https://polyhaven.com/a/qwantani_sunrise_puresky"
+    },
+    {
+      "mood": "day",
+      "file": "hdri/day.hdr",
+      "slug": "qwantani_noon_puresky",
+      "name": "Qwantani Noon (Pure Sky)",
+      "authors": [
+        "Greg Zaal",
+        "Jarod Guest"
+      ],
+      "page": "https://polyhaven.com/a/qwantani_noon_puresky"
+    },
+    {
+      "mood": "evening",
+      "file": "hdri/evening.hdr",
+      "slug": "qwantani_dusk_2_puresky",
+      "name": "Qwantani Dusk 2 (Pure Sky)",
+      "authors": [
+        "Greg Zaal",
+        "Jarod Guest"
+      ],
+      "page": "https://polyhaven.com/a/qwantani_dusk_2_puresky"
+    }
+  ],
+  "models": [
+    {
+      "slug": "brass_diya_lantern",
+      "file": "props/brass_diya_lantern.glb",
+      "name": "Brass Diya Lantern",
+      "authors": [
+        "Bhargav Kubal"
+      ],
+      "page": "https://polyhaven.com/a/brass_diya_lantern"
+    },
+    {
+      "slug": "brass_pot_01",
+      "file": "props/brass_pot_01.glb",
+      "name": "Brass Pot 01",
+      "authors": [
+        "Rico Cilliers"
+      ],
+      "page": "https://polyhaven.com/a/brass_pot_01"
+    },
+    {
+      "slug": "brass_vase_02",
+      "file": "props/brass_vase_02.glb",
+      "name": "Brass Vase 02",
+      "authors": [
+        "Rico Cilliers"
+      ],
+      "page": "https://polyhaven.com/a/brass_vase_02"
+    },
+    {
+      "slug": "metal_jug",
+      "file": "props/metal_jug.glb",
+      "name": "Metal Jug",
+      "authors": [
+        "Anzor Lezhava"
+      ],
+      "page": "https://polyhaven.com/a/metal_jug"
+    },
+    {
+      "slug": "planter_pot_clay",
+      "file": "props/planter_pot_clay.glb",
+      "name": "Planter Pot Clay",
+      "authors": [
+        "Amal Kumar"
+      ],
+      "page": "https://polyhaven.com/a/planter_pot_clay"
+    },
+    {
+      "slug": "ceramic_pot",
+      "file": "props/ceramic_pot.glb",
+      "name": "Ceramic Pot",
+      "authors": [
+        "Aron Łyczek"
+      ],
+      "page": "https://polyhaven.com/a/ceramic_pot"
+    },
+    {
+      "slug": "wicker_basket_01",
+      "file": "props/wicker_basket_01.glb",
+      "name": "Wicker Basket 01",
+      "authors": [
+        "Kuutti Siitonen"
+      ],
+      "page": "https://polyhaven.com/a/wicker_basket_01"
+    },
+    {
+      "slug": "wicker_basket_02",
+      "file": "props/wicker_basket_02.glb",
+      "name": "Wicker Basket 02",
+      "authors": [
+        "Kuutti Siitonen"
+      ],
+      "page": "https://polyhaven.com/a/wicker_basket_02"
+    },
+    {
+      "slug": "wooden_bucket_01",
+      "file": "props/wooden_bucket_01.glb",
+      "name": "Wooden Bucket 01",
+      "authors": [
+        "James Ray Cock"
+      ],
+      "page": "https://polyhaven.com/a/wooden_bucket_01"
+    },
+    {
+      "slug": "wooden_crate_01",
+      "file": "props/wooden_crate_01.glb",
+      "name": "Wooden Crate 01",
+      "authors": [
+        "James Ray Cock"
+      ],
+      "page": "https://polyhaven.com/a/wooden_crate_01"
+    },
+    {
+      "slug": "folding_wooden_stool",
+      "file": "props/folding_wooden_stool.glb",
+      "name": "Folding Wooden Stool",
+      "authors": [
+        "Ulan Cabanilla"
+      ],
+      "page": "https://polyhaven.com/a/folding_wooden_stool"
+    },
+    {
+      "slug": "wooden_stool_01",
+      "file": "props/wooden_stool_01.glb",
+      "name": "Wooden Stool 01",
+      "authors": [
+        "Kuutti Siitonen"
+      ],
+      "page": "https://polyhaven.com/a/wooden_stool_01"
+    },
+    {
+      "slug": "tea_set_01",
+      "file": "props/tea_set_01.glb",
+      "name": "Tea Set 01",
+      "authors": [
+        "James Ray Cock",
+        "Rico Cilliers",
+        "Jurita Burger"
+      ],
+      "page": "https://polyhaven.com/a/tea_set_01"
+    },
+    {
+      "slug": "painted_wooden_bench",
+      "file": "props/painted_wooden_bench.glb",
+      "name": "Painted Wooden Bench",
+      "authors": [
+        "Kirill Sannikov"
+      ],
+      "page": "https://polyhaven.com/a/painted_wooden_bench"
+    },
+    {
+      "slug": "shrub_01",
+      "file": "props/shrub_01.glb",
+      "name": "Shrub 01",
+      "authors": [
+        "Rico Cilliers"
+      ],
+      "page": "https://polyhaven.com/a/shrub_01"
+    },
+    {
+      "slug": "shrub_03",
+      "file": "props/shrub_03.glb",
+      "name": "Shrub 03",
+      "authors": [
+        "Rico Cilliers"
+      ],
+      "page": "https://polyhaven.com/a/shrub_03"
+    },
+    {
+      "slug": "boulder_01",
+      "file": "props/boulder_01.glb",
+      "name": "Boulder 01",
+      "authors": [
+        "Rico Cilliers"
+      ],
+      "page": "https://polyhaven.com/a/boulder_01"
+    },
+    {
+      "slug": "rock_moss_set_01",
+      "file": "props/rock_moss_set_01.glb",
+      "name": "Rock Moss Set 01",
+      "authors": [
+        "Kless Gyzen"
+      ],
+      "page": "https://polyhaven.com/a/rock_moss_set_01"
+    }
+  ]
+}

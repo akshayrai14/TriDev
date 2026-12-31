@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 720">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#152448"/><stop offset=".58" stop-color="#397282"/><stop offset="1" stop-color="#c99477"/>
+    </linearGradient>
+    <linearGradient id="desk" x2="0.9" y2="0.5">
+      <stop stop-color="#362834"/><stop offset=".38" stop-color="#c07752"/><stop offset="1" stop-color="#332631"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".8" y2=".2">
+      <stop stop-color="#ffc680"/><stop offset=".15" stop-color="#c66937"/><stop offset=".6" stop-color="#873c32"/><stop offset="1" stop-color="#482535"/>
+    </linearGradient>
+    <radialGradient id="pool">
+      <stop stop-color="#ffd383" stop-opacity=".88"/><stop offset="1" stop-color="#f59b39" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="screen">
+      <stop stop-color="#00e0c4" stop-opacity=".27"/><stop offset="1" stop-color="#10546c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="lines" width="100" height="10" patternUnits="userSpaceOnUse">
+      <rect width="100" height="10" fill="#f7d799"/><path d="M0 9H100" stroke="#b3a47e" stroke-width=".8"/>
+    </pattern>
+    <pattern id="lights" width="42" height="33" patternUnits="userSpaceOnUse">
+      <path d="M2 0v11M23 0v11" stroke-width="8" stroke="#ea9c57"/><path d="M23 0v11" stroke-width="5" stroke="#3e5161"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="720" fill="#10232e"/>
+  <path fill="#172d36" d="M50 0H900V425H0Z"/>
+  <path d="M420 10H900V360H420Z" fill="#081529"/>
+  <path d="M432 20H900V345H432Z" fill="url(#sky)"/>
+  <circle cx="719" cy="87" r="128" fill="url(#screen)"/>
+  <circle cx="719" cy="87" r="38" fill="#f8deb5"/>
+  <path fill="#365162" d="M432 247V208H480V162H509V210H557V181H593V212H627V195H671V211H764V177H800V190H890V350H432Z"/>
+  <path fill="#213446" d="M432 345V245H522V204H600V250H658V217H694V201H706L714 176L722 157L727 134L732 157L740 176L748 201H761V221H818V165H900V345Z"/>
+  <path fill="url(#lights)" d="M535 222H585V282H535ZM706 230H789V267H706ZM834 186H898V251H834Z"/>
+  <path fill="#101e30" d="M432 350V311H490V286H562V302H652V263H702V279H789V252H840V281H900V350Z"/>
+  <g stroke="#081627" fill="none">
+    <path d="M432 188Q668 333 900 178M432 93Q607 226 900 125M432 145Q657 284 900 120" stroke-width="2"/>
+    <path d="M615 17V344M437 285H900" stroke-width="11"/>
+    <path d="M498 18V345M557 18V345M683 18V345M745 18V345M806 18V345M868 18V345" stroke-width="4"/>
+  </g>
+  <path fill="#ffb84b" d="M586 124L609 152L579 173L559 145Z"/><path stroke="#ae583a" fill="none" d="M586 124L579 173Q550 193 580 221M559 145L609 152"/>
+  <path d="M407 0H490Q501 168 443 240L489 397H387Z" fill="#162431"/>
+  <path d="M437 0H462L421 264L445 397H404Z" fill="#253b41"/>
+  <path fill="#0b1729" d="M356 340H900V367H356Z"/>
+  <g transform="translate(252 99) rotate(-7)">
+    <rect width="126" height="154" fill="#9e9878"/>
+    <rect x="42" y="-7" width="40" height="15" fill="#7b785f"/>
+    <text x="15" y="33" font-family="sans-serif" font-size="17" font-weight="bold" fill="#262837">IIT JEE</text>
+    <path d="M15 48H108M15 63H93M15 78H103M15 93H88M15 108H105" stroke="#58544a" stroke-width="3"/>
+    <path d="M15 123L30 139L58 111" stroke="#873e32" stroke-width="4" fill="none"/>
+  </g>
+  <path fill="url(#desk)" d="M45 424L900 418V649L0 596Z"/>
+  <ellipse fill="url(#pool)" cx="345" cy="488" rx="290" ry="126"/>
+  <path d="M215 450L169 318L294 270" fill="none" stroke="#211e2c" stroke-width="18" stroke-linejoin="round"/>
+  <ellipse cx="216" cy="453" rx="48" ry="13" fill="#191c29"/>
+  <circle cx="168" cy="318" r="13" fill="#9b674d"/>
+  <path fill="#274950" d="M251 301Q231 254 273 240Q312 232 332 275L363 283L255 332Z"/>
+  <ellipse cx="309" cy="307" rx="60" ry="10" transform="rotate(-24 309 307)" fill="#fff0b5"/>
+  <path d="M255 331L203 499L526 530L363 283Z" fill="#ffc378" opacity=".18"/>
+  <circle cx="322" cy="330" r="163" fill="url(#pool)" opacity=".66"/>
+  <g transform="translate(118 459) rotate(-9)">
+    <rect y="25" width="146" height="22" rx="3" fill="#865038"/>
+    <rect y="2" width="158" height="24" rx="3" fill="#183d42"/>
+    <text x="12" y="18" font-size="13" font-weight="bold" font-family="sans-serif" fill="#e8bc84">PHYSICS · II</text>
+    <rect x="12" y="-17" width="134" height="18" rx="3" fill="#e69551"/>
+  </g>
+  <g transform="translate(276 480) rotate(8) skewX(-18)">
+    <path d="M0 2Q60 -10 112 1Q160 -9 230 2V77Q162 67 113 80Q66 69 0 77Z" fill="url(#lines)"/>
+    <path d="M113 1V77M26 57V17L85 57ZM35 43L49 34" stroke="#81564a" stroke-width="2" fill="none"/>
+    <text x="125" y="29" fill="#825543" font-family="serif" font-size="13">v² = u² + 2as</text>
+    <path d="M63 61l116 -29" stroke="#143e4b" stroke-width="6"/>
+  </g>
+  <ellipse cx="494" cy="409" rx="232" ry="171" fill="url(#screen)"/>
+  <rect x="348" y="320" width="252" height="145" rx="10" fill="#0c1525" stroke="#ae8064" stroke-width="3"/>
+  <rect x="358" y="330" width="232" height="124" rx="3" fill="#123746"/>
+  <path d="M348 465H600L652 502H380Z" fill="#2e2b34"/>
+  <path d="M380 472H578L605 488H402Z" fill="#131d29"/>
+  <path stroke="#67cec2" stroke-width="2" fill="none" d="M474 347L490 363L474 379L458 363ZM469 363H479"/>
+  <path d="M406 425H543M431 433H522" stroke="#347f83" stroke-width="3"/>
+  <path fill="#0f1522" d="M0 596L900 649V720H0Z"/>
+  <path fill="#2c1d2d" d="M687 399Q617 377 614 306Q592 298 598 252L623 208L722 197L773 248L757 347L729 376Z"/>
+  <path fill="#e79a65" d="M604 259L629 247L698 276L718 349L720 393L657 407L654 352Q608 352 604 259Z"/>
+  <path fill="#101522" d="M608 289Q575 249 605 216L590 215Q634 171 681 182L658 165Q755 164 776 230L793 216Q785 236 780 241Q811 322 728 369L695 359L676 309L642 289L631 243Z"/>
+  <path fill="#29303a" d="M592 215Q640 160 701 193Q661 186 636 226L626 213L601 254Z"/>
+  <path fill="#f5ad69" d="M637 415L616 394L643 366L733 370L760 407Z"/>
+  <path fill="url(#gold)" d="M630 376Q603 405 557 420L483 489L420 505L451 533L585 507L533 720H876L817 465Q795 416 722 376Q662 425 630 376Z"/>
+  <path fill="#142438" d="M569 514Q763 484 856 533L900 720H548Z"/>
+  <path d="M568 533Q738 499 852 545" stroke="#36454a" stroke-width="6" fill="none"/>
+  <path fill="#d68c59" d="M464 502L441 492L392 495L409 506L392 517L448 522Z"/>
+</svg>

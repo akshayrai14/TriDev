@@ -1,0 +1,14 @@
+{
+  "generator": "User-configured GPT image deployment",
+  "purpose": "Original AI-generated material scans; not photographs of real ghats.",
+  "prompt": "Create an original photorealistic PBR BASE COLOR MATERIAL ATLAS, exactly\n3 columns by 2 rows, six equally sized SQUARE cells, filling the whole 1536x1024\nimage. NO gaps, NO labels, NO typography, NO border. Every cell must be an\northographic straight-on flat surface scan with even neutral diffuse light, no\ndirectional shading, no cast shadows, no perspective. Each separate cell should\ntile seamlessly on all edges. Authentic, restrained materials from the old\nriverfront of Varanasi, India, not fantasy or shiny game art.\nTop left: warm light beige weathered sandstone paving slabs, irregular subtle\nstone pores, small worn joints and delicate erosion, no plants.\nTop middle: pale ivory lime plaster, softly mottled aged mineral surface, tiny\ncracks and subtle wear, almost neutral white so a 3D material can tint it.\nTop right: old warm medium-brown wooden riverboat planks, lengthwise vertical wood\ngrain, fine weathering and narrow joints, not heavily painted.\nBottom left: close-up off-white handwoven cotton cloth, small visible natural\nthreads, completely flat, no large folds or clothing silhouettes.\nBottom middle: authentic muted brick-red and ivory checked cotton gamcha cloth,\nsmall woven checks, delicate threads, completely flat, no folds.\nBottom right: rough pale stone with irregular patches of dark olive-green river\nmoss and algae, damp granular surface, sparse moss rather than dense grass.\nThis is a technical material sheet for wrapping real volumetric 3D meshes.\nDo not draw objects, architecture, people, boats, gods or scenes.",
+  "materials": [
+    "sandstone",
+    "plaster",
+    "wood",
+    "linen",
+    "gamcha",
+    "moss"
+  ],
+  "resolution": 512
+}

@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.tools/
+.vercel/
+native/
+__pycache__/
+rail-review-*.jpg
+.cache/
+test-results/
+*.log
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+gptimage2_creds*
+public/models/
+.reference-cache/
